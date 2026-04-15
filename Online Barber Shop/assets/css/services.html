@@ -1,0 +1,639 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title> Lad's Barbershop</title>
+  <meta name="title" content="Barbershop">
+  
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/favicon.jpg">
+  
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rubik:wght@300,400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- 
+    - flaticon
+  -->
+  <link rel="stylesheet" href="assets/css/flaticon.min.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./ >
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #HEADE
+  -->
+
+  <header class="header">
+
+    <div class="header-top">
+      <div class="container">
+
+        <ul class="header-top-list">
+
+
+    <div class="header-bottom" data-header>
+      <div class="container">
+
+        <a href="#" class="logo">
+          <em>Lad's Barbers</em>
+          <span class="span">Barber Shop</span>
+        </a>
+
+         
+
+        <nav class="navbar container" data-navbar>
+          <ul class="navbar-list">
+
+            <li class="navbar-item">
+              <a href="#home" class="navbar-link" data-nav-link>Home</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#services" class="navbar-link" data-nav-link>Services</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#gallery" class="navbar-link" data-nav-link>Gallery</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#pricing" class="navbar-link" data-nav-link>Pricing</a>
+            </li>
+
+            <li class="navbar-item">
+              <a href="#appointment" class="navbar-link" data-nav-link>Appointment</a>
+            </li>
+
+          </ul>
+        </nav>
+
+        </a>
+
+      </div>
+    </div>
+
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+
+
+      
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero has-before has-bg-image" id="home" aria-label="home"
+        style="background-image: url('./assets/images/hero-banner.jpg')">
+        <div class="container">
+
+          <h2 class="h1 hero-title">THE GROOMING LOUNGE</h2>
+
+          <p class="hero-text">
+            Your haircut should reflect your personality, not the other way around. With our wildly popular styles and premium tapers, you can finally cut your hair to fit your look, not the other way around.
+          </p>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+
+      <section class="section service" id="services" aria-label="services">
+        <div class="container">
+
+      <!-- 
+        - #PRICING
+      -->
+
+      <section class="section pricing has-bg-image has-before" id="pricing" aria-label="pricing"
+        style="background-image: url('./assets/images/pricing-bg.jpg')">
+        <div class="container">
+
+          <h2 class="h2 section-title text-center">Affordable Pricing Plan</h2>
+
+          <p class="section-text text-center">
+           <b><em>We make sure our clients are satisied with our services at very affordable prices
+          </p>
+
+          <div class="pricing-tab-container">
+
+            <ul class="tab-filter">
+
+              <li>
+                <button class="filter-btn active" data-filter-btn="all">
+                  <div class="btn-icon">
+    
+                  </div>
+
+
+                  <p class="btn-text">All Pricing</p>
+                </button>
+              </li>
+
+            </ul>
+
+            <ul class="grid-list">
+
+              <li data-filter="shaving"> 
+                <div class="pricing-card">
+
+                  <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                  </figure>
+
+                  <div class="wrapper">
+                    <h3 class="h3 card-title">Hair Cutting </h3>
+
+                    <p class="card-text">30-40 minutes</p>
+                  </div>
+
+                  <data class="card-price" value="1500"> <h6>1500Ksh</h6></data>
+
+                </div>
+              </li>
+
+              <li data-filter="shaving">
+                <div class="pricing-card">
+
+                  <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                    
+                  </figure>
+
+                  <div class="wrapper">
+                    <h3 class="h3 card-title">Beard shaving & Trimmming</h3>
+
+                    <p class="card-text">20-40 minutes</p>
+                  </div>
+
+                  <data class="card-price" value="1000"><h6>1000Ksh</h6></data>
+
+                </div>
+              </li>
+
+              <li data-filter="shaving">
+                <div class="pricing-card">
+
+                  <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                    
+                  </figure>
+
+                  <div class="wrapper">
+                    <h3 class="h3 card-title">Kids Haircut</h3>
+
+                    <p class="card-text">20-40 minutes</p>
+                  </div>
+
+                  <data class="card-price" value="1000"><h6>1000Ksh</h6></data>
+
+                </div>
+              </li>
+
+              <li data-filter="Hair dying">
+                <div class="pricing-card">
+
+                  <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+            
+                  </figure>
+
+                  <div class="wrapper">
+                    <h3 class="h3 card-title">Hair dying & Washing</h3>
+
+                    <p class="card-text">20-40 minutes</p>
+                  </div>
+
+                  <data class="card-price" value="2500"> <h6>2500Ksh</h6></data>
+
+                </div>
+              </li>
+
+              <li data-filter="face-washing">
+                <div class="pricing-card">
+
+                  <figure class="card-banner img-holder" style="--width: 90; --height: 90;">
+                  
+                  </figure>
+
+                  <div class="wrapper">
+                    <h3 class="h3 card-title">Full Facial</h3>
+
+                    <p class="card-text">30 minutes</p>
+                  </div>
+
+                  <data class="card-price" value="500"> <h6>500Ksh</h6></data>
+
+                </div>
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #GALLERY
+      -->
+
+      <section class="section gallery" id="gallery" aria-label="photo gallery">
+        <div class="container">
+
+          <div class="title-wrapper">
+
+            <div>
+              <h2 class="h2 section-title">Photo Gallery</h2>
+
+              <p class="section-text">
+                We put together a few photos of our siple and amazing work for you to see
+              </p>
+            </div>
+
+            
+
+          </div>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="gallery-card">
+
+                <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                  <img src="./assets/images/gallery-1.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                    class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <p class="card-text">Haircut </p>
+
+
+                  <li>
+                    <div class="gallery-card">
+      
+                      <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                        <img src="./assets/images/2.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                          class="img-cover">
+                      </figure>
+      
+                      <div class="card-content">
+      
+                        
+      
+                        <p class="card-text">Haircut </p>
+                  
+                  </a>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="gallery-card">
+
+                <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                  <img src="./assets/images/gallery-2.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                    class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+             
+
+                  <p class="card-text">Haircut </p>
+
+
+
+
+                  <li>
+                    <div class="gallery-card">
+      
+                      <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                        <img src="./assets/images/kids cut-01.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                          class="img-cover">
+                      </figure>
+      
+                      <div class="card-content">
+      
+                        
+      
+                        <p class="card-text">Kids Haircut </p>
+
+                        
+                  <li>
+                    <div class="gallery-card">
+      
+                      <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                        <img src="./assets/images/beard trimming-02.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                          class="img-cover">
+                      </figure>
+      
+                      <div class="card-content">
+      
+                        <p class="card-text">Beard Trimmming </p>
+
+                              <li>
+                                <div class="gallery-card">
+                  
+                                  <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                                    <img src="./assets/images/service_1.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                                      class="img-cover">
+                                  </figure>
+                  
+                                  <div class="card-content">
+                  
+                                    
+                  
+                                    <p class="card-text">Haircut </p>
+                  
+                  </a>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+
+              <div class="gallery-card">
+
+                <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                  <img src="./assets/images/gallery-3.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                    class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+
+                  <p class="card-text">Haircut</p>
+                 
+                   
+                  </a>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="gallery-card">
+
+                <figure class="card-banner img-holder" style="--width: 422; --height: 550;">
+                  <img src="./assets/images/gallery-4.jpg" width="422" height="550" loading="lazy" alt="Hair Cutting"
+                    class="img-cover">
+                </figure>
+
+                <div class="card-content">
+
+                  <p class="card-text">Haircut</p>
+
+                  </a>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #APPOINTMENT
+      -->
+
+      <section class="section appoin" id="appointment" aria-label="appointment">
+        <div class="container">
+
+          <div class="appoin-card">
+
+            <div class="card-content">
+
+              <h2 class="h2 section-title">Make Appointment</h2>
+
+              <p class="section-text">
+              if you would like to explore our services kindly book an appointment here
+              </p>
+
+              <form action="users.php" class="appoin-form">
+
+                <div class="input-wrapper">
+                  <input type="text" name="name" placeholder="Your Full Name" required class="input-field">
+
+                  <input type="email" name="email_address" placeholder="Email Address" required class="input-field">
+                </div>
+
+
+
+                
+                <div class="input-wrapper">
+                  <input type="text" name="phone" placeholder="Phone Number" required class="input-field">
+
+                  
+                  <select name="category" class="input-field">
+
+                    <option value="Select category">Select category</option>
+                    <option value="Hair Cutting">Hair Cutting</option>
+                    <option value="Beard shaving & Trimmming">Beard shaving & Trimmming</option>
+                    <option value="FullFacial">Full Facial</option>
+                    <option value="Hair dying">Hair dying & Washing</option>
+                    <option value="Kids haircut">Kids Haircut</option>
+
+                  </select>
+
+   
+
+                  
+                </div>
+
+                <input type="date" name="date" required class="input-field date">
+
+                <select name="category" class="input-field">
+
+                  <option value="Select Time slot">Select Time slot</option>
+                  <option value="08:00am- 09:00am">08:00am- 09:00am</option>
+                  <option value="08:30am- 09:30am">08:30am- 09:30am</option>
+                  <option value="10:00am- 11:00am">10:00am- 11:00am</option>
+                  <option value="11:00am- 12:00pm">11:00am- 12:00pm</option>
+                  <option value="12:00pm- 01:00pm">12:00pm- 01:00pm</option>
+                  <option value="01:00pm- 02:00pm">01:00pm- 02:00pm</option>
+                  <option value="02:00pm- 03:00pm">02:00pm- 03:00pm</option>
+                  <option value="03:00pm- 04:00pm">03:00pm- 04:00pm</option>
+                  <option value="04:00pm- 05:00pm">04:00pm- 05:00pm</option>
+                  <option value="05:00pm- 06:00pm">05:00pm- 06:00pm</option>
+                  <option value="06:00pm- 07:00pm">06:00pm- 07:00pm</option>
+                  <option value="07:00pm- 08:00pm">07:00pm- 08:00pm</option>
+
+
+                </select>
+
+
+                <textarea name="message" placeholder="Write Message" required class="input-field"></textarea>
+
+                <button type="submit" class="form-btn">
+                  <span class="span">Book Appointment Now</span>
+
+                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+                </button>
+                
+              </form>
+
+            </div>
+
+          
+          </div>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+  <footer class="footer has-bg-image" style="background-image: url('./assets/images/pricing-bg.jpg')">
+  
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            Lad's barbers
+            <span class="span">Barbershop</span>
+          </a>
+
+            </button>
+
+          </form>
+
+        </div>
+
+          <ul class="footer-list">
+
+            <li>
+              <p class="footer-list-title">Contact Us</p>
+            </li>
+
+
+
+            <li class="footer-list-item">
+              <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+              <address class="contact-link">
+                Greenhouse mall, Ngong road, First floor
+                <a href="https://www.google.com/maps/place/Greenhouse+Mall/data=!4m7!3m6!1s0x182f109987d40207:0x35c35ad0b10f9d1e!8m2!3d-1.300497!4d36.781778!16s%2Fg%2F11c1q9kt8_!19sChIJBwLUh5kQLxgRHp0PsdBawzU?authuser=0&hl=en&rclk=1" target="_blank" rel="noopener noreferrer">View on map</a>
+              </address>
+            </li>
+
+            <li class="footer-list-item">
+              <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+
+              <a href="tel:0714618081" class="contact-link">071461801</a>
+            </li>
+
+            <li class="footer-list-item">
+              <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+
+              <span class="contact-link">Opening hours: Monday - Saturday, 08:00 am - 09:00 pm</span>
+            </li>
+
+            <li class="footer-list-item">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+              <a href="mailto:barberslads@gmail.com" class="contact-link">barberslads@gmail.com</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js" defer></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
+<footer>
+  <p>&copy; 2023 Lad's barbers</p>
+</footer>
+</body>
+</html>
